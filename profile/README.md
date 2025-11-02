@@ -6,15 +6,15 @@
 
 ---
 
-#### **Welcome to the Hub of Collaborative Innovation**
+### **Welcome to the Hub of Collaborative Innovation**
 
 The SparkleMCA Open Source Community (SparkleMCA-OSC) is the premier student-led initiative from the MCA Department, dedicated to bridging the gap between academic theory and real-world software development. We are a collective of passionate developers, thinkers, and creators.
 
-#### **Our Mission**
+### **Our Mission**
 
 To cultivate a vibrant ecosystem of collaboration, innovation, and continuous learning. We empower students to build impactful projects, master cutting-edge technologies, and contribute to the global open-source landscape.
 
-#### **What We Do**
+### **What We Do**
 
 - **🚀 Project-Based Learning:** Dive into meaningful, collaborative projects that solve real problems and enhance your portfolio.
 - **💡 Structured Learning:** We provide technical sessions, hands-on workshops, and expert guidance to help you master in-demand skills.
